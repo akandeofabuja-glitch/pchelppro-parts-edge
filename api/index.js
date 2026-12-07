@@ -68,7 +68,7 @@ a{color:#1a5fb4}
 
 <p>The parts hub and the repair-or-replace guide work as a pair for exactly this reason. The hub teaches you what each part does and which tests are safe, so the fault gets named. The decision guide teaches you what to check, what a quote must name, and how to compare it with a replacement, so the named fault turns into a decision you can stand behind. Together they keep the two most common mistakes out of the picture: replacing a computer over a fault that was never named, and authorising a repair without a written quote that names the fault, the part, the labour, the extra charges and the warranty. For the full decision steps, including the fault-matching guides and the written-quote checklist, see <a href="https://pchelppro.co.uk/next-steps/repair-replace/">https://pchelppro.co.uk/next-steps/repair-replace/</a></p>
 
-<p>More from PC Help Pro: our computer help guides on Supabase and Supabase Edge Functions.</p>
+<p>More from PC Help Pro: our computer help guide on <a href="https://cloud-stack-railway-production.up.railway.app/pchelppro/">Railway</a>.</p>
 
 </body>
 </html>
